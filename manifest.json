@@ -1,0 +1,15 @@
+{
+ "name":"Shoemix Nigeria",
+ "short_name":"Shoemix",
+ "start_url":"/",
+ "display":"standalone",
+ "background_color":"#ffffff",
+ "theme_color":"#1a1a1a",
+ "icons":[
+  {
+   "src":"images/logo.png",
+   "sizes":"512×512",
+   "type":"image/png",
+  }
+ ]
+}
