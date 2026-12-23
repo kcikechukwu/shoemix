@@ -1,201 +1,76 @@
-<!DOCTYPE html>
-<html>
+<!doctype html>
+<html lang="en">
 <head>
- <meta charset="UTF-8">
- <meta name="viewport" content="width=device-width, initial-scale=1">
- <title>Shoemix|Stylish shoe for every step|free shipping NG</title>
- <link rel="apple-touch-icon" href="apple-touch-icon.png" title="" type="" />
- <link rel="icon" href="images/logo.png"/>
- <meta property="og:title" content="shoemix - stylish sneakers nigeria" />
- <meta property="og:description" content="Premium shoes for men & women. Fast delivery across Nigeria."/>
- <meta property="og:image" content="https://shoemix.netlify.app/images/logo.png">
- <meta property="og:url" content="https://shoemix.netlify.app"/>
- <link rel="canonical" href="https://shoemix.netlify.app">
- 
- <script type="application/id+json">
-  {
-  "@context":"https://schema.org",
-  "@type":"Organization",
-  "name":"Shoemix",
-  "url":"https://shoemix.netlify.app",
-  "logo":"https://shoemix.netlify.app/images/logo.png"
-  }
- </script>
- <link rel="stylesheet" href="style.css">
- <link rel="manifest" href="manifest.json">
- <meta name="theme-color" content="#1a1a1a">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f5f0">
+  <meta name="description" content="Discover your next favourite pair at Shoemix. Explore expressive everyday sneakers and statement footwear.">
+  <title>Shoemix — Find Your Stride</title>
+  <link rel="canonical" href="https://shoemix.netlify.app/">
+  <link rel="icon" href="images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <meta property="og:title" content="Shoemix — Find Your Stride">
+  <meta property="og:description" content="Discover your next favourite pair at Shoemix.">
+  <meta property="og:image" content="https://shoemix.netlify.app/images/logo.png">
+  <meta property="og:url" content="https://shoemix.netlify.app/">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Organization","name":"Shoemix","url":"https://shoemix.netlify.app/","logo":"https://shoemix.netlify.app/images/logo.png"}
+  </script>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <div class="announcement">THE RIGHT PAIR CHANGES EVERYTHING <span>—</span> FIND YOUR STRIDE.</div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Shoemix home"><img src="images/logo.png" alt=""><span>shoe<span class="brand-accent">mix.</span></span></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span></button>
+    <nav id="primary-nav" class="primary-nav">
+      <a href="#home">Home</a><a href="#shop">Collection</a><a href="#story">Our approach</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="header-cta" href="#shop">Explore shoes <span>↗</span></a>
+  </header>
 
- <header>
-   <div class="container">
-     <a href="index.html">
-     <img src="images/logo.png" alt="Shoemix" class="logo"/>
-      <span class="brand">Shoemix</span>
-    </a>
-    
-    <img src="images/menu-icon.png"     alt="shoemix-menu" class="menu" onclick="navbar()"/>
-  </div>
- </header>
- 
-  <main>
-  <section id="nav-bar">
-  <div class="container">
-   <nav onclick="removetwo()">
-    <ul>
-     <li><a href="#hero">Home</a></li>
-     <li><a href="#shop">Shop</a></li>
-     <li><a href="#contact">Contact</a></li>
-     <li><a href="#contact">Blog</a></li>
-    </ul>
-   </nav>
-   </div>
-  </section>
-  
-  <div id="remove" onclick="remove()"></div>
-  
-  <section id="hero">
-   <div class="container">
-    <h1>Step Up With <span>Shoemix</span> Right Now.</h1>
-    <p>Wherever you walk, Shoemix brings you premium sneakers engineered for all-day comfort and global style.</p>
-    <img src="images/shoe-8.jpeg" alt="shoemix shoe"/>
-   </div>
-  </section>
-  
-  <section id="shop">
-   <div class="container">
-    <h2>Featured Collection</h2>
-    
-    <article>
-    <img src="images/shoe-1.jpeg" alt="shoemix-air-runner-shoe" id="shoe-one"/>
-     <h3>Air Runner</h3>
-     <p class="price">$350</p>
-    </article>
-    
-     <article>
-  <img src="images/shoe-2.jpeg" alt="shoemix-women-heel"/>
-  <h3>Women heel</h3>
-  <p class="price">$300</p>
- </article>
-   
- <article>
-  <img src="images/shoe-3.jpeg" alt="shoemix-smart-sneaker" />
-  <h3>Smart sneaker</h3>
-  <p class="price">$400</p>
- </article>
-   
-    <article>
-  <img src="images/shoe-4.jpeg" alt="shoemix-sneaker"/>
-  <h3>Hype sneaker</h3>
-  <p class="price">$500</p>
- </article>
-   
-       <article>
-     <img src="images/shoe-5.jpeg" alt="shoemix-stratos-sprint"/>
-     <h3>Stratos Sprint</h3>
-     <p class="price">$500</p>
-    </article>
-   
-          <article>
-        <img src="images/shoe-6.jpeg" alt="shoemix-Urban-glide"/>
-        <h3>Urban Glide</h3>
-        <p class="price">$750</p>
-       </article>
-   
-   <article>
- <img src="images/shoe-7.jpeg" alt="shoemix-Terra-trek" />
- <h3>Terra trek</h3>
- <p class="price">$550</p>
-</article>
-   
-   <article>
- <img src="images/shoe-10.jpeg" alt="shoemix-nimbus-cloud" />
- <h3>Nimbus cloud</h3>
- <p class="price">$520</p>
-</article>
-   
-   <article>
- <img src="images/shoe-11.jpeg" alt="shoemix-velocity-apex"/>
- <h3>Velocity apex</h3>
- <p class="price">$750</p>
-</article>
-   
-   <article>
- <img src="images/shoe-12.jpeg" alt="shoemix-Metro-dash"/>
- <h3>Metro dash</h3>
- <p class="price">$450</p>
-</article>
-   
-   <article>
- <img src="images/shoe-13.jpeg" alt="shoemix-pulse-runner"/>
- <h3>Pulse runner</h3>
- <p class="price">$567</p>
-</article>
-  
-  <article>
- <img src="images/shoe-14.jpeg" alt="shoemix-velvet-stride"/>
- <h3>Velvet stride</h3>
- <p class="price">$452</p>
- <div class="line"></div>
-</article>
-  </div>
-  </section>
+  <main id="home">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> MADE TO MOVE WITH YOU</p>
+        <h1>Every step.<br><em>Your statement.</em></h1>
+        <p class="hero-description">A fresh perspective on everyday footwear. Find a pair that feels like you, wherever the day takes you.</p>
+        <div class="hero-actions"><a class="button button-dark" href="#shop">Explore collection <span>↗</span></a><a class="text-link" href="#story">Discover Shoemix <span>↓</span></a></div>
+        <div class="hero-note"><span class="note-mark">✳</span><span><strong>Style starts from the ground up.</strong><br>Find the pair that moves you.</span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-image-wrap"><img src="images/shoe-8.jpeg" alt="Featured Shoemix footwear"><span class="image-stamp">STEP<br>INTO<br>STYLE</span></div>
+        <div class="hero-caption"><span>THE NEW ROTATION</span><span>01 / 04</span></div>
+      </div>
+    </section>
+
+    <section class="ticker" aria-label="Shoemix message"><div>MOVE WITH CONFIDENCE <b>✳</b> OWN YOUR EVERYDAY <b>✳</b> FIND YOUR STRIDE <b>✳</b> MOVE WITH CONFIDENCE <b>✳</b></div></section>
+
+    <section class="collection section-wrap" id="shop">
+      <div class="section-heading"><div><p class="eyebrow">THE SHOEMIX EDIT</p><h2>Good shoes.<br><em>Great energy.</em></h2></div><p class="section-intro">From easy everyday looks to pairs that get noticed, explore the collection and find your next go-to.</p></div>
+      <div class="collection-tools"><span class="product-count">12 PAIRS TO EXPLORE</span><div class="filters" role="group" aria-label="Filter collection"><button class="filter active" data-filter="all">All pairs</button><button class="filter" data-filter="sneaker">Sneakers</button><button class="filter" data-filter="style">Statement styles</button></div></div>
+      <div class="product-grid">
+        <article class="product-card" data-kind="sneaker"><a class="product-image" href="#contact"><img src="images/shoe-1.jpeg" alt="Air Runner shoe"><span class="product-tag">EVERYDAY</span></a><div class="product-meta"><div><h3>Air Runner</h3><p>Easy everyday energy</p></div><strong>$350</strong></div></article>
+        <article class="product-card" data-kind="style"><a class="product-image" href="#contact"><img src="images/shoe-2.jpeg" alt="Women's heel"><span class="product-tag">ELEVATED</span></a><div class="product-meta"><div><h3>Women Heel</h3><p>A little extra polish</p></div><strong>$300</strong></div></article>
+        <article class="product-card" data-kind="sneaker"><a class="product-image" href="#contact"><img src="images/shoe-3.jpeg" alt="Smart sneaker"><span class="product-tag">DAILY PICK</span></a><div class="product-meta"><div><h3>Smart Sneaker</h3><p>Made for the daily rotation</p></div><strong>$400</strong></div></article>
+        <article class="product-card" data-kind="sneaker"><a class="product-image" href="#contact"><img src="images/shoe-4.jpeg" alt="Hype sneaker"><span class="product-tag">BOLD LOOK</span></a><div class="product-meta"><div><h3>Hype Sneaker</h3><p>Stand out naturally</p></div><strong>$500</strong></div></article>
+        <article class="product-card" data-kind="sneaker"><a class="product-image" href="#contact"><img src="images/shoe-5.jpeg" alt="Stratos Sprint shoe"><span class="product-tag">IN MOTION</span></a><div class="product-meta"><div><h3>Stratos Sprint</h3><p>Keep your day moving</p></div><strong>$500</strong></div></article>
+        <article class="product-card" data-kind="sneaker"><a class="product-image" href="#contact"><img src="images/shoe-6.jpeg" alt="Urban Glide shoe"><span class="product-tag">CITY READY</span></a><div class="product-meta"><div><h3>Urban Glide</h3><p>Comfort meets character</p></div><strong>$750</strong></div></article>
+        <article class="product-card" data-kind="style"><a class="product-image" href="#contact"><img src="images/shoe-7.jpeg" alt="Terra Trek shoe"><span class="product-tag">OUT THERE</span></a><div class="product-meta"><div><h3>Terra Trek</h3><p>For wherever you wander</p></div><strong>$550</strong></div></article>
+        <article class="product-card" data-kind="sneaker"><a class="product-image" href="#contact"><img src="images/shoe-10.jpeg" alt="Nimbus Cloud shoe"><span class="product-tag">SOFT FEEL</span></a><div class="product-meta"><div><h3>Nimbus Cloud</h3><p>Light look, easy feel</p></div><strong>$520</strong></div></article>
+        <article class="product-card" data-kind="sneaker"><a class="product-image" href="#contact"><img src="images/shoe-11.jpeg" alt="Velocity Apex shoe"><span class="product-tag">FEATURED</span></a><div class="product-meta"><div><h3>Velocity Apex</h3><p>Bring the energy</p></div><strong>$750</strong></div></article>
+        <article class="product-card" data-kind="sneaker"><a class="product-image" href="#contact"><img src="images/shoe-12.jpeg" alt="Metro Dash shoe"><span class="product-tag">CITY STYLE</span></a><div class="product-meta"><div><h3>Metro Dash</h3><p>Made for the everyday</p></div><strong>$450</strong></div></article>
+        <article class="product-card" data-kind="sneaker"><a class="product-image" href="#contact"><img src="images/shoe-13.jpeg" alt="Pulse Runner shoe"><span class="product-tag">FRESH PICK</span></a><div class="product-meta"><div><h3>Pulse Runner</h3><p>Find your rhythm</p></div><strong>$567</strong></div></article>
+        <article class="product-card" data-kind="style"><a class="product-image" href="#contact"><img src="images/shoe-14.jpeg" alt="Velvet Stride shoe"><span class="product-tag">SIGNATURE</span></a><div class="product-meta"><div><h3>Velvet Stride</h3><p>Finish the look</p></div><strong>$452</strong></div></article>
+      </div>
+    </section>
+
+    <section class="brand-story" id="story"><div class="story-mark">S<span>.</span></div><div><p class="eyebrow">A DIFFERENT WAY TO STEP</p><h2>Make room for<br><em>your own style.</em></h2><p>Great footwear is more than the finishing touch. It is part of how you show up. Shoemix brings together expressive styles for the moments that make up your everyday.</p><a class="button button-light" href="#shop">Find your pair <span>↗</span></a></div></section>
   </main>
- 
-  <footer id="contact">
-  <div class="container">
-  <article>
-   <h5>Info</h5>
-   <nav>
-    <ul>
-     <li><a href="#">Track Your Order</a></li>
-     <li><a href="#">Our Blog</a></li>
-    <li><a href="#">Privacy Policy</a></li>
-    <li><a href="#">Shipping</a></li>
-    <li><a href="#">Contact Us</a></li>
-    <li><a href="#">Help</a></li>
-    <li><a href="#">Community</a></li>
-    </ul>
-   </nav>
-  </article>
-  
-    <article>
-   <h5>About</h5>
-   <nav>
-    <ul>
-     <li><a href="#">History</a></li>
-     <li><a href="#">Our team</a></li>
-     <li><a href="#">Services</a></li>
-     <li><a href="#">Company</a></li>
-     <li><a href="#">Manufacture</a></li>
-     <li><a href="#">Wholesale</a></li>
-     <li><a href="#">Retail</a></li>
-    </ul>
-   </nav>
-  </article>
-  
-      <article>
-     <h5>Get In Touch</h5>
-     <nav>
-      <ul>
-       <li><a href="#">Shoemix Online Store 445 Main Street, Nigeria</a></li>
-       <li><a href="#">Facebook</a></li>
-       <li><a href="#">Instagram</a></li>
-       <li><a href="#">X (formerly twitter)</a></li>
-       <li><a href="#">Whatsapp</a></li>
-       <li><a href="#">Linkedin</a></li>
-      </ul>
-     </nav>
-    </article>
- <p>&copy; 2026 Shoemix, All Rights Reserved</p>
-  </div>
- </footer>
- <script>
-  if('serviceWorker'in navigation){
-  window.addEventListener('load',()=>{
-  navigator.serviceWorker.register('/sw.js');
-  });
-  }
- </script>
- <script src="script.js"></script>
+
+  <footer id="contact"><div class="footer-main"><a class="brand footer-brand" href="#home"><img src="images/logo.png" alt=""><span>shoe<span class="brand-accent">mix.</span></span></a><div class="footer-message"><p class="eyebrow">LET'S GET YOU MOVING</p><h2>Your next favourite<br>pair is waiting.</h2></div><div class="footer-links"><span>EXPLORE</span><a href="#home">Home</a><a href="#shop">Collection</a><a href="#story">Our approach</a></div><div class="footer-links"><span>GET IN TOUCH</span><p>For product and order enquiries, reach out through your preferred Shoemix contact channel.</p></div></div><div class="footer-bottom"><span>© 2026 Shoemix. All rights reserved.</span><a href="#home">BACK TO TOP ↑</a></div></footer>
+  <script src="script.js"></script>
+</body>
 </html>
